@@ -12,7 +12,7 @@ jobs:
   security:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - name: Run security scan
       run: |
         if command -v bandit >/dev/null 2>&1; then
@@ -22,9 +22,10 @@ jobs:
           safety check --json || true
         fi
     - name: Upload security reports
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: security-reports
+        if-no-files-found: ignore
         path: |
           bandit_report.json
           safety_report.json
