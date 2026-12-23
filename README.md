@@ -1,3 +1,5 @@
+> **Archived & Merged:** This repository has been merged into [SPECIAL-SENSE-AI](https://github.com/Roshan8005/SPECIAL-SENSE-AI) (`backend/`). Please follow active development there.
+
 # roshans-digital-brain
 
 Local-first modular AI brain kernel and FastAPI server inspired by human neuroanatomy.
